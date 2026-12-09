@@ -8,6 +8,4 @@ I studied computer science at UCLA and am pursuing my master's at USC.
 
 [Portfolio](https://henwoo.dev)
 
-## GitHub Stats
-
 ![Henry's GitHub stats](./profile/stats.svg)
