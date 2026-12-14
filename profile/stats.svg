@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">henwoo&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Commits  (last year) : 380, Total PRs: 56</desc>
+        <desc id="descId">Total Commits  (last year) : 384, Total PRs: 59</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 190.12192631828637;
+        stroke-dashoffset: 188.78322344754363;
       }
     }
   
@@ -158,7 +158,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >380</text>
+      >384</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -173,7 +173,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >56</text>
+      >59</text>
     </g>
   </g>
     </svg>
